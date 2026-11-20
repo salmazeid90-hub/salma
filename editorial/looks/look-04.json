@@ -20,8 +20,8 @@
     355,
     380
    ],
-   "title": "الشال",
-   "text": "نقشة النمر بأهداب"
+   "title": "THE SCARF",
+   "text": "Leopard, fringed"
   },
   {
    "side": "left",
@@ -29,8 +29,8 @@
     330,
     700
    ],
-   "title": "الطبقة البنّية",
-   "text": "قصّة غير متماثلة"
+   "title": "THE LAYER",
+   "text": "Asymmetric chocolate"
   },
   {
    "side": "left",
@@ -38,8 +38,8 @@
     205,
     1232
    ],
-   "title": "الحذاء",
-   "text": "لوفر بنّي بنعل عريض"
+   "title": "THE LOAFERS",
+   "text": "Chunky brown"
   },
   {
    "side": "right",
@@ -47,8 +47,8 @@
     515,
     195
    ],
-   "title": "الحجاب",
-   "text": "أزرق هادئ"
+   "title": "THE HIJAB",
+   "text": "Soft blue"
   },
   {
    "side": "right",
@@ -56,8 +56,8 @@
     595,
     430
    ],
-   "title": "البلوزة",
-   "text": "زرقاء بأكمام طويلة"
+   "title": "THE TOP",
+   "text": "Blue, long sleeves"
   },
   {
    "side": "right",
@@ -65,29 +65,29 @@
     520,
     1050
    ],
-   "title": "البنطال",
-   "text": "واسع ينسدل بانسيابية"
+   "title": "THE TROUSERS",
+   "text": "Wide and fluid"
   }
  ],
  "palette": [
   {
-   "name": "أزرق",
+   "name": "Blue",
    "hex": "#6E80D8"
   },
   {
-   "name": "عسلي",
+   "name": "Honey",
    "hex": "#9A7154"
   },
   {
-   "name": "شوكولا",
+   "name": "Chocolate",
    "hex": "#4A3238"
   },
   {
-   "name": "كونياك",
+   "name": "Cognac",
    "hex": "#7A4632"
   },
   {
-   "name": "ذهبي",
+   "name": "Gold",
    "hex": "#C9A75E"
   }
  ]

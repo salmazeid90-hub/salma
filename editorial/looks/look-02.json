@@ -20,8 +20,8 @@
     445,
     300
    ],
-   "title": "الحجاب",
-   "text": "رمادي فضّي"
+   "title": "THE HIJAB",
+   "text": "Silver grey"
   },
   {
    "side": "left",
@@ -29,8 +29,8 @@
     355,
     915
    ],
-   "title": "الخواتم",
-   "text": "فضية رقيقة"
+   "title": "THE RINGS",
+   "text": "Delicate silver"
   },
   {
    "side": "left",
@@ -38,8 +38,8 @@
     420,
     1350
    ],
-   "title": "الخطوط",
-   "text": "رمادي وأسود لامع"
+   "title": "THE STRIPES",
+   "text": "Grey & black shimmer"
   },
   {
    "side": "right",
@@ -47,8 +47,8 @@
     640,
     560
    ],
-   "title": "الجاكيت",
-   "text": "أبيض بسحّاب"
+   "title": "THE JACKET",
+   "text": "White, zip front"
   },
   {
    "side": "right",
@@ -56,8 +56,8 @@
     555,
     410
    ],
-   "title": "المشابك",
-   "text": "معدنية سوداء"
+   "title": "THE CLASPS",
+   "text": "Black metal hooks"
   },
   {
    "side": "right",
@@ -65,29 +65,29 @@
     470,
     880
    ],
-   "title": "الوشاح",
-   "text": "مخمل أسود معقود"
+   "title": "THE SASH",
+   "text": "Black velvet, knotted"
   }
  ],
  "palette": [
   {
-   "name": "أبيض",
+   "name": "White",
    "hex": "#F2F1EE"
   },
   {
-   "name": "رمادي",
+   "name": "Grey",
    "hex": "#A9A6B4"
   },
   {
-   "name": "فحمي",
+   "name": "Charcoal",
    "hex": "#3A3846"
   },
   {
-   "name": "أسود",
+   "name": "Black",
    "hex": "#16141A"
   },
   {
-   "name": "فضي",
+   "name": "Silver",
    "hex": "#C9CBD1"
   }
  ],

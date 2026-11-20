@@ -1,4 +1,4 @@
-# إطلالات الأسبوع: Eman Reyad weekly outfit carousel
+# Outfit Inspirations: weekly carousel
 
 An Instagram fashion-editorial carousel: one cover plus one slide per look.
 
@@ -27,10 +27,9 @@ The masters are 2160×2700 (4:5) PNG and JPG. Upload-ready 1080×1350 JPGs are i
    shaped correctly, then exported with headless Chromium.
 
 ## Type
-- Name lockup **إيمان رياض**: *إيمان* in Reem Kufi Bold with *رياض* in Alexandria Thin.
-  The bold/hairline contrast is the series signature.
-- Everything else is set in Alexandria (labels, notes), and the look numbers are
-  ordinal words in Reem Kufi (الأولى، الثانية…).
+- Cover title: *Outfit* in Cormorant Garamond Light Italic, with INSPIRATIONS in tracked Jost caps.
+- Slides: small tracked Jost caps for labels, Cormorant italic for notes and the look number.
+- The slides carry no name masthead, so the figures are larger.
 - Fonts are in `fonts/` (SIL Open Font License).
 
 ## Add a look

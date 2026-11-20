@@ -53,8 +53,8 @@
     268,
     280
    ],
-   "title": "الحجاب",
-   "text": "بيج فاتح"
+   "title": "THE HIJAB",
+   "text": "Soft ivory"
   },
   {
    "side": "left",
@@ -62,8 +62,8 @@
     205,
     440
    ],
-   "title": "القميص",
-   "text": "أزرق سماوي"
+   "title": "THE SHIRT",
+   "text": "Sky blue"
   },
   {
    "side": "left",
@@ -71,8 +71,8 @@
     260,
     900
    ],
-   "title": "البنطال",
-   "text": "واسع بطيّات أمامية"
+   "title": "THE TROUSERS",
+   "text": "Wide, front pleats"
   },
   {
    "side": "right",
@@ -80,8 +80,8 @@
     440,
     420
    ],
-   "title": "الصديري",
-   "text": "جملي بخياطة ظاهرة"
+   "title": "THE VEST",
+   "text": "Camel, topstitched"
   },
   {
    "side": "right",
@@ -89,8 +89,8 @@
     290,
     548
    ],
-   "title": "الحزام",
-   "text": "بنّي بإبزيم ذهبي"
+   "title": "THE BELT",
+   "text": "Brown, gold buckle"
   },
   {
    "side": "right",
@@ -98,29 +98,29 @@
     420,
     1218
    ],
-   "title": "الحذاء",
-   "text": "بلون النود"
+   "title": "THE SHOES",
+   "text": "Nude"
   }
  ],
  "palette": [
   {
-   "name": "سماوي",
+   "name": "Sky",
    "hex": "#9DB2EA"
   },
   {
-   "name": "جملي",
+   "name": "Camel",
    "hex": "#C39A86"
   },
   {
-   "name": "كريمي",
+   "name": "Cream",
    "hex": "#DCCFC4"
   },
   {
-   "name": "بنّي",
+   "name": "Brown",
    "hex": "#5C3218"
   },
   {
-   "name": "ذهبي",
+   "name": "Gold",
    "hex": "#C9A75E"
   }
  ]

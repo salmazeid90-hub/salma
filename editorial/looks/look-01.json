@@ -81,8 +81,8 @@
     414,
     330
    ],
-   "title": "الحجاب",
-   "text": "بيج رملي ناعم"
+   "title": "THE HIJAB",
+   "text": "Soft taupe drape"
   },
   {
    "side": "left",
@@ -90,8 +90,8 @@
     333,
     792
    ],
-   "title": "الأساور",
-   "text": "ذهبية متراكبة"
+   "title": "THE WRIST",
+   "text": "Stacked gold bangles"
   },
   {
    "side": "left",
@@ -99,8 +99,8 @@
     372,
     1300
    ],
-   "title": "الطيّات",
-   "text": "بلون الإسبريسو"
+   "title": "THE PLEATS",
+   "text": "Full-length espresso"
   },
   {
    "side": "right",
@@ -108,8 +108,8 @@
     600,
     500
    ],
-   "title": "الجاكيت",
-   "text": "نعناعي بأزرار عسكرية"
+   "title": "THE JACKET",
+   "text": "Mint, military buttons"
   },
   {
    "side": "right",
@@ -117,8 +117,8 @@
     440,
     600
    ],
-   "title": "العقد",
-   "text": "حبّات ملكيت طويلة"
+   "title": "THE BEADS",
+   "text": "Long malachite strand"
   },
   {
    "side": "right",
@@ -126,29 +126,29 @@
     437,
     706
    ],
-   "title": "الحزام",
-   "text": "جلد كونياك بإبزيم"
+   "title": "THE BELT",
+   "text": "Cognac buckle, cinched"
   }
  ],
  "palette": [
   {
-   "name": "نعناعي",
+   "name": "Mint",
    "hex": "#45C2B1"
   },
   {
-   "name": "رملي",
+   "name": "Taupe",
    "hex": "#B3A495"
   },
   {
-   "name": "كونياك",
+   "name": "Cognac",
    "hex": "#9A5A36"
   },
   {
-   "name": "إسبريسو",
+   "name": "Espresso",
    "hex": "#3B2D35"
   },
   {
-   "name": "ذهبي",
+   "name": "Gold",
    "hex": "#C9A75E"
   }
  ]

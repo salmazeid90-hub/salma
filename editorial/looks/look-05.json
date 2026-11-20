@@ -78,8 +78,8 @@
     520,
     330
    ],
-   "title": "الحجاب",
-   "text": "أزرق ملكي"
+   "title": "THE HIJAB",
+   "text": "Royal blue"
   },
   {
    "side": "left",
@@ -87,8 +87,8 @@
     420,
     800
    ],
-   "title": "الكارديجان",
-   "text": "طويل بجيوب أمامية"
+   "title": "THE CARDIGAN",
+   "text": "Maxi, patch pockets"
   },
   {
    "side": "left",
@@ -96,8 +96,8 @@
     480,
     1350
    ],
-   "title": "البنطال",
-   "text": "أسود واسع"
+   "title": "THE TROUSERS",
+   "text": "Black, wide leg"
   },
   {
    "side": "right",
@@ -105,8 +105,8 @@
     585,
     545
    ],
-   "title": "العقد",
-   "text": "سلاسل فضية بشرّابة"
+   "title": "THE NECKLACE",
+   "text": "Silver chain tassel"
   },
   {
    "side": "right",
@@ -114,8 +114,8 @@
     560,
     760
    ],
-   "title": "البلوزة",
-   "text": "ساتان كحلي بطبقات"
+   "title": "THE TOP",
+   "text": "Navy satin, tiered"
   },
   {
    "side": "right",
@@ -123,29 +123,29 @@
     574,
     686
    ],
-   "title": "الخواتم",
-   "text": "فضية لافتة"
+   "title": "THE RINGS",
+   "text": "Statement silver"
   }
  ],
  "palette": [
   {
-   "name": "ملكي",
+   "name": "Royal",
    "hex": "#3036D2"
   },
   {
-   "name": "نيلي",
+   "name": "Indigo",
    "hex": "#2B2A6E"
   },
   {
-   "name": "كحلي",
+   "name": "Navy",
    "hex": "#18163B"
   },
   {
-   "name": "أسود",
+   "name": "Black",
    "hex": "#121014"
   },
   {
-   "name": "فضي",
+   "name": "Silver",
    "hex": "#C4C6CC"
   }
  ]
