@@ -148,10 +148,12 @@ def sr4(cfg, graded, box):
 
 
 # ---- layer ------------------------------------------------------------------------
-def render_layer(cfg, target_lin, fig_h, out_path, outline=OUTLINE):
+def render_layer(cfg, target_lin, fig_h, out_path, outline=OUTLINE, shadow_path=None):
     """Render the look as an RGBA layer whose figure is `fig_h` device px tall.
 
     Returns metadata: layer size, feet position and annotation anchors (layer px).
+    With `shadow_path` the shadow is saved as its own layer (for animation)
+    instead of being baked in.
     """
     alpha = clean_alpha(cfg)
     zoom = HeadZoom(cfg["head"]["center"], cfg["head"]["radius"])
@@ -207,8 +209,13 @@ def render_layer(cfg, target_lin, fig_h, out_path, outline=OUTLINE):
     sh = nd.gaussian_filter(sticker, SHADOW["blur"]) * SHADOW["opacity"]
     sh = nd.shift(sh, (SHADOW["dy"], SHADOW["dx"]), order=1)
 
-    layer = Image.new("RGBA", (Wl, Hl), SHADOW["color"] + (0,))
-    layer.putalpha(Image.fromarray((sh * 255).astype(np.uint8)))
+    shadow = Image.new("RGBA", (Wl, Hl), SHADOW["color"] + (0,))
+    shadow.putalpha(Image.fromarray((sh * 255).astype(np.uint8)))
+    if shadow_path:
+        shadow.save(shadow_path, compress_level=3)
+        layer = Image.new("RGBA", (Wl, Hl), (255, 255, 255, 0))
+    else:
+        layer = shadow
     white = Image.new("RGBA", (Wl, Hl), (255, 255, 255, 0))
     white.putalpha(Image.fromarray((sticker * 255).astype(np.uint8)))
     layer.alpha_composite(white)

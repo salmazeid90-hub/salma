@@ -41,3 +41,11 @@ cover). Run:
     pip install rembg scipy pillow numpy onnx onnxruntime
     python3 build.py          # all slides + cover
     python3 build.py 06       # one slide
+
+## Animated test (one slide)
+`python3 animate.py 01` writes `output/look-01-animated.mp4`: a 5 s seamless loop,
+1080×1350, 30 fps, H.264. Only rigid moves of existing layers are used. The cutout
+sways ±0.75° from the feet and floats a few pixels; the shadow stays grounded;
+the arch drifts for parallax and catches a soft light sheen; the palette swatches
+breathe in a wave; the outfit notes draw in from the garment outward, then
+retract, so the last frame meets the first. The face and outfit are never warped.
