@@ -1,36 +1,155 @@
 {
-  "number": "01",
-  "source": "source/look-01.jpg",
-  "output": "output/eman-reyad-look-01.png",
-
-  "headline": "Eman Reyad",
-  "kicker": "On-set style, one look at a time",
-
-  "mask_cuts": [
-    {
-      "note": "remove the purple armchair that sits behind the left side of the skirt",
-      "polygon": [[150, 745], [300, 748], [304, 760], [308, 776], [314, 792],
-                  [315, 820], [314, 840], [308, 860], [305, 880], [301, 950],
-                  [296, 1020], [296, 1060], [300, 1100], [150, 1110]]
-    }
+ "number": "01",
+ "source": "source/look-01.jpg",
+ "mask_cuts": [
+  {
+   "polygon": [
+    [
+     150,
+     745
+    ],
+    [
+     300,
+     748
+    ],
+    [
+     304,
+     760
+    ],
+    [
+     308,
+     776
+    ],
+    [
+     314,
+     792
+    ],
+    [
+     315,
+     820
+    ],
+    [
+     314,
+     840
+    ],
+    [
+     308,
+     860
+    ],
+    [
+     305,
+     880
+    ],
+    [
+     301,
+     950
+    ],
+    [
+     296,
+     1020
+    ],
+    [
+     296,
+     1060
+    ],
+    [
+     300,
+     1100
+    ],
+    [
+     150,
+     1110
+    ]
+   ]
+  }
+ ],
+ "mask_keep": [],
+ "head": {
+  "center": [
+   482,
+   282
   ],
-
-  "head": { "center": [482, 282], "radius": [112, 138], "scale": 1.28 },
-
-  "annotations": [
-    { "side": "left",  "anchor": [414, 330], "y": 760,  "title": "THE HIJAB",   "text": "Soft taupe drape" },
-    { "side": "left",  "anchor": [333, 792], "y": 1420, "title": "THE WRIST",   "text": "Stacked gold bangles" },
-    { "side": "left",  "anchor": [372, 1300], "y": 1960, "title": "THE PLEATS", "text": "Full-length espresso" },
-    { "side": "right", "anchor": [600, 500], "y": 1020,  "title": "THE JACKET",  "text": "Mint, military buttons" },
-    { "side": "right", "anchor": [440, 600], "y": 1270, "title": "THE BEADS",   "text": "Long malachite strand" },
-    { "side": "right", "anchor": [437, 706], "y": 1520, "title": "THE BELT",    "text": "Cognac buckle, cinched" }
-  ],
-
-  "palette": [
-    { "name": "Mint",     "hex": "#45C2B1" },
-    { "name": "Taupe",    "hex": "#B3A495" },
-    { "name": "Cognac",   "hex": "#9A5A36" },
-    { "name": "Espresso", "hex": "#3B2D35" },
-    { "name": "Gold",     "hex": "#C9A75E" }
+  "radius": [
+   112,
+   138
   ]
+ },
+ "annotations": [
+  {
+   "side": "left",
+   "anchor": [
+    414,
+    330
+   ],
+   "title": "الحجاب",
+   "text": "بيج رملي ناعم"
+  },
+  {
+   "side": "left",
+   "anchor": [
+    333,
+    792
+   ],
+   "title": "الأساور",
+   "text": "ذهبية متراكبة"
+  },
+  {
+   "side": "left",
+   "anchor": [
+    372,
+    1300
+   ],
+   "title": "الطيّات",
+   "text": "بلون الإسبريسو"
+  },
+  {
+   "side": "right",
+   "anchor": [
+    600,
+    500
+   ],
+   "title": "الجاكيت",
+   "text": "نعناعي بأزرار عسكرية"
+  },
+  {
+   "side": "right",
+   "anchor": [
+    440,
+    600
+   ],
+   "title": "العقد",
+   "text": "حبّات ملكيت طويلة"
+  },
+  {
+   "side": "right",
+   "anchor": [
+    437,
+    706
+   ],
+   "title": "الحزام",
+   "text": "جلد كونياك بإبزيم"
+  }
+ ],
+ "palette": [
+  {
+   "name": "نعناعي",
+   "hex": "#45C2B1"
+  },
+  {
+   "name": "رملي",
+   "hex": "#B3A495"
+  },
+  {
+   "name": "كونياك",
+   "hex": "#9A5A36"
+  },
+  {
+   "name": "إسبريسو",
+   "hex": "#3B2D35"
+  },
+  {
+   "name": "ذهبي",
+   "hex": "#C9A75E"
+  }
+ ]
 }

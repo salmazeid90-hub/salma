@@ -1,0 +1,141 @@
+{
+ "number": "02",
+ "source": "source/look-02.jpg",
+ "mask_cuts": [],
+ "mask_keep": [],
+ "head": {
+  "center": [
+   508,
+   266
+  ],
+  "radius": [
+   110,
+   135
+  ]
+ },
+ "annotations": [
+  {
+   "side": "left",
+   "anchor": [
+    445,
+    300
+   ],
+   "title": "الحجاب",
+   "text": "رمادي فضّي"
+  },
+  {
+   "side": "left",
+   "anchor": [
+    355,
+    915
+   ],
+   "title": "الخواتم",
+   "text": "فضية رقيقة"
+  },
+  {
+   "side": "left",
+   "anchor": [
+    420,
+    1350
+   ],
+   "title": "الخطوط",
+   "text": "رمادي وأسود لامع"
+  },
+  {
+   "side": "right",
+   "anchor": [
+    640,
+    560
+   ],
+   "title": "الجاكيت",
+   "text": "أبيض بسحّاب"
+  },
+  {
+   "side": "right",
+   "anchor": [
+    555,
+    410
+   ],
+   "title": "المشابك",
+   "text": "معدنية سوداء"
+  },
+  {
+   "side": "right",
+   "anchor": [
+    470,
+    880
+   ],
+   "title": "الوشاح",
+   "text": "مخمل أسود معقود"
+  }
+ ],
+ "palette": [
+  {
+   "name": "أبيض",
+   "hex": "#F2F1EE"
+  },
+  {
+   "name": "رمادي",
+   "hex": "#A9A6B4"
+  },
+  {
+   "name": "فحمي",
+   "hex": "#3A3846"
+  },
+  {
+   "name": "أسود",
+   "hex": "#16141A"
+  },
+  {
+   "name": "فضي",
+   "hex": "#C9CBD1"
+  }
+ ],
+ "clone_patches": [
+  {
+   "note": "hide the glass tabletop edge that crosses in front of the hem",
+   "polygon": [
+    [
+     688,
+     1243
+    ],
+    [
+     702,
+     1248
+    ],
+    [
+     713,
+     1300
+    ],
+    [
+     713,
+     1387
+    ],
+    [
+     690,
+     1387
+    ],
+    [
+     658,
+     1362
+    ],
+    [
+     642,
+     1320
+    ],
+    [
+     644,
+     1284
+    ],
+    [
+     664,
+     1256
+    ]
+   ],
+   "offset": [
+    -16,
+    -140
+   ]
+  }
+ ]
+}
