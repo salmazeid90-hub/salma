@@ -13,5 +13,106 @@
   212,
   540,
   250
+ ],
+ "layout": "circle",
+ "title": [
+  "Full",
+  "Circle."
+ ],
+ "details": [
+  {
+   "box": [
+    400,
+    400,
+    600,
+    600
+   ],
+   "caption": "Silver eyelet rings"
+  },
+  {
+   "box": [
+    372,
+    670,
+    652,
+    850
+   ],
+   "caption": "A layer of black lace"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "blush beige, lace pattern"
+  ],
+  [
+   "Jacket",
+   "black, silver eyelets"
+  ],
+  [
+   "Collar",
+   "high, stand-up"
+  ],
+  [
+   "Layer",
+   "black lace, scalloped"
+  ],
+  [
+   "Trousers",
+   "black, wide-leg"
+  ],
+  [
+   "Shoes",
+   "black, glossy"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    448,
+    250,
+    470,
+    330
+   ],
+   "light"
+  ],
+  [
+   "Lace print",
+   [
+    448,
+    250,
+    470,
+    330
+   ],
+   "dark"
+  ],
+  [
+   "Eyelet",
+   [
+    520,
+    640,
+    562,
+    684
+   ],
+   "light"
+  ],
+  [
+   "Jacket",
+   [
+    520,
+    450,
+    580,
+    520
+   ]
+  ],
+  [
+   "Trousers",
+   [
+    460,
+    900,
+    560,
+    1050
+   ]
+  ]
  ]
 }

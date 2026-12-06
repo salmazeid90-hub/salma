@@ -126,48 +126,156 @@ def cover_html(geo, keys):
 </body></html>"""
 
 
-# ---- outfit slide ----------------------------------------------------------------------
-def slide_html(cfg, g, pal, key):
-    n = cfg["number"]
-    panel = tint(key, .40)
-    d1, d2 = cfg["details"]
-    credits = "".join(f'<div class="cr"><span class="caps">{k}</span><span class="it">{v}</span></div>'
-                      for k, v in cfg["credits"])
-    chips = "".join(f'<div class="chip"><i style="background:{c}"></i><b>{name}</b><span>{c}</span></div>'
-                    for name, c in pal)
-    return HEAD + f"""
-<style>
-.title{{position:absolute;left:548px;top:104px;font:400 italic 128px/0.92 Bod;letter-spacing:-.02em;z-index:5;white-space:nowrap}}
-.title span{{display:block}} .title span+span{{margin-left:96px}}
-.cap{{position:absolute;font:400 italic 17px Bod;color:var(--ink);z-index:6}}
-.cap em{{font:500 10px Jost;letter-spacing:.3em;font-style:normal;color:var(--muted);margin-right:8px}}
-.credits{{position:absolute;left:612px;top:894px;width:410px}}
-.credits .h{{margin-bottom:12px}}
-.cr{{display:flex;align-items:baseline;gap:12px;padding:3px 0 4px;border-bottom:1px solid var(--hair)}}
-.cr .caps{{width:92px;font-size:9.5px;letter-spacing:.28em;color:var(--muted)}}
-.cr .it{{font-size:18px}}
-.chips{{position:absolute;left:612px;top:1200px;display:flex;gap:9px}}
-.chip{{display:flex;flex-direction:column;gap:5px}}
-.chip i{{width:74px;height:50px;display:block;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}}
-.chip b{{font:500 9px Jost;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}}
-.chip span{{font:400 9px Jost;letter-spacing:.14em;color:var(--muted)}}
-</style>
-{MARKS}
-<div class="abs" style="left:0;top:118px;width:560px;height:1232px;background:{panel}"></div>
-<div class="abs" style="left:60px;top:40px;line-height:1;white-space:nowrap">{nameplate(22, '.12em')}</div>
-<div class="abs caps" style="right:60px;top:44px">Look {n} / {len(LOOKS):02d}</div>
-<div class="abs" style="left:60px;right:60px;top:78px;height:1px;background:var(--hair)"></div>
+# ---- outfit slides ---------------------------------------------------------------------
+# Each look gets its own layout; the header, type and paper keep the series together.
+SLIDE_CSS = """<style>
+.cap{position:absolute;font:400 italic 17px Bod;color:var(--ink);z-index:6}
+.cap em{font:500 10px Jost;letter-spacing:.3em;font-style:normal;color:var(--muted);margin-right:8px}
+.cr{display:flex;align-items:baseline;gap:12px;padding:3px 0 4px;border-bottom:1px solid var(--hair)}
+.cr .caps{width:92px;flex:none;font-size:9.5px;letter-spacing:.28em;color:var(--muted)}
+.cr .it{font-size:18px;white-space:nowrap}
+.chip b{font:500 9px Jost;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+.chip span{font:400 9px Jost;letter-spacing:.14em;color:var(--muted)}
+.chip i{display:block;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.ttl{position:absolute;line-height:.92;letter-spacing:-.02em;white-space:nowrap;z-index:5}
+.ttl .r{font:500 1em/.92 Bod} .ttl .i{font:400 italic 1em/.92 Bod}
+</style>"""
+
+
+def header(n):
+    return (f'{MARKS}<div class="abs" style="left:60px;top:40px;line-height:1;white-space:nowrap;z-index:6">'
+            f'{nameplate(22, ".12em")}</div><div class="abs caps" style="right:60px;top:44px;z-index:6">'
+            f'Look {n} / {len(LOOKS):02d}</div>'
+            f'<div class="abs" style="left:60px;right:60px;top:78px;height:1px;background:var(--hair);z-index:6"></div>')
+
+
+def credits(cfg, left, top, width, label=92, size=18, tight=False):
+    lh = "line-height:1.3;padding:2px 0 3px;" if tight else ""
+    rows = "".join(f'<div class="cr" style="{lh}"><span class="caps" style="width:{label}px">{k}</span>'
+                   f'<span class="it" style="font-size:{size}px">{v}</span></div>' for k, v in cfg["credits"])
+    return (f'<div class="abs" style="left:{left}px;top:{top}px;width:{width}px;z-index:5">'
+            f'<div class="caps" style="margin-bottom:12px">On Eman</div>{rows}</div>')
+
+
+def chips_row(pal, left, top, w=74, h=50, gap=9):
+    c = "".join(f'<div class="chip" style="display:flex;flex-direction:column;gap:5px">'
+                f'<i style="width:{w}px;height:{h}px;background:{c}"></i><b>{nm}</b><span>{c}</span></div>'
+                for nm, c in pal)
+    return f'<div class="abs" style="left:{left}px;top:{top}px;display:flex;gap:{gap}px;z-index:5">{c}</div>'
+
+
+def photo(src, left, top, w, h, rot=0, z=4, radius=None):
+    r = f"border-radius:{radius};" if radius else ""
+    ir = f' style="border-radius:{radius}"' if radius else ""
+    return (f'<div class="photo" style="left:{left}px;top:{top}px;width:{w}px;height:{h}px;{r}'
+            f'transform:rotate({rot}deg);z-index:{z}"><img src="{src}"{ir}></div>')
+
+
+def cap(num, text, left, top, width=None):
+    w = f"width:{width}px;" if width else "white-space:nowrap;"
+    return f'<div class="cap" style="left:{left}px;top:{top}px;{w}"><em>{num}.</em>{text}</div>'
+
+
+def pt(g, height, cx, feet, xs, ys):
+    """Source-pixel point -> page position of a figure placed with figure()."""
+    s = height / g["h"] * prep.K
+    left = cx - g["feet_x"] * s
+    return left + (xs - g["box"][0]) * s, feet - height + (ys - g["box"][1]) * s
+
+
+def layout_panel(cfg, g, pal, key):
+    """Look 05: colour panel bleeding off the left, pasted photos on the right."""
+    n, (d1, d2) = cfg["number"], cfg["details"]
+    return f"""{header(n)}
+<div class="abs" style="left:0;top:118px;width:560px;height:1232px;background:{tint(key, .40)}"></div>
 {figure(f"cut-{n}.png", g, 1120, 300, 1262, z=3)}
-<div class="title"><span>{cfg['title'][0]}</span><span>{cfg['title'][1]}</span></div>
-<div class="photo" style="left:612px;top:420px;width:236px;height:236px;transform:rotate(-1.6deg);z-index:4">
- <img src="detail-{n}-1.jpg"></div>
-<div class="cap" style="left:614px;top:672px"><em>I.</em>{d1['caption']}</div>
-<div class="photo" style="left:790px;top:520px;width:232px;height:298px;transform:rotate(1.2deg);z-index:5">
- <img src="detail-{n}-2.jpg"></div>
-<div class="cap" style="left:792px;top:834px"><em>II.</em>{d2['caption']}</div>
-<div class="credits"><div class="h caps">On Eman</div>{credits}</div>
-<div class="chips">{chips}</div>
-</body></html>"""
+<div class="ttl" style="left:548px;top:104px;font-size:128px"><span class="i" style="display:block">{cfg['title'][0]}</span>
+<span class="i" style="display:block;margin-left:96px">{cfg['title'][1]}</span></div>
+{photo(f"detail-{n}-1.jpg", 612, 420, 236, 236, -1.6)}{cap("I", d1["caption"], 614, 672)}
+{photo(f"detail-{n}-2.jpg", 790, 520, 232, 298, 1.2, z=5)}{cap("II", d2["caption"], 792, 834)}
+{credits(cfg, 612, 894, 410)}{chips_row(pal, 612, 1200)}"""
+
+
+def layout_circle(cfg, g, pal, key):
+    """Look 01: figure on the right; a round crop echoes the eyelet rings."""
+    n, (d1, d2) = cfg["number"], cfg["details"]
+    return f"""{header(n)}
+<div class="abs" style="left:480px;top:118px;width:600px;height:1232px;background:{tint(key, .42)}"></div>
+{figure(f"cut-{n}.png", g, 1130, 775, 1266, z=3)}
+<div class="abs" style="left:128px;top:100px;width:300px;height:300px;border:1px solid var(--ink);border-radius:50%;opacity:.45"></div>
+{photo(f"detail-{n}-1.jpg", 72, 112, 286, 286, 0, radius="50%")}{cap("I", d1["caption"], 84, 424)}
+{photo(f"detail-{n}-2.jpg", 112, 478, 316, 203, -1.4)}{cap("II", d2["caption"], 116, 706)}
+<div class="ttl" style="left:58px;top:772px;font-size:122px"><span class="r" style="display:block">{cfg['title'][0]}</span>
+<span class="i" style="display:block;margin-left:58px">{cfg['title'][1]}</span></div>
+{credits(cfg, 60, 1000, 392, label=86, size=17, tight=True)}{chips_row(pal, 60, 1226, w=70, h=40, gap=8)}"""
+
+
+def layout_arch(cfg, g, pal, key):
+    """Look 02: symmetric arch, title across the top, notes in two side columns."""
+    n, (d1, d2) = cfg["number"], cfg["details"]
+    stack = "".join(f'<div style="padding:7px 0 8px;border-bottom:1px solid var(--hair)">'
+                    f'<div class="caps" style="font-size:9px;letter-spacing:.28em;color:var(--muted)">{k}</div>'
+                    f'<div class="it" style="font-size:17px;margin-top:4px;white-space:nowrap">{v}</div></div>'
+                    for k, v in cfg["credits"])
+    chips = "".join(f'<div class="chip" style="display:flex;align-items:center;gap:12px;margin-bottom:12px">'
+                    f'<i style="width:58px;height:42px;background:{c}"></i><div style="display:flex;flex-direction:column;gap:4px">'
+                    f'<b>{nm}</b><span>{c}</span></div></div>' for nm, c in pal)
+    return f"""{header(n)}
+<div class="ttl" style="left:0;right:0;top:100px;text-align:center;font-size:150px;z-index:1">
+<span class="r">{cfg['title'][0]}</span> <span class="i">{cfg['title'][1]}</span></div>
+<div class="abs" style="left:276px;top:262px;width:528px;height:1088px;border-radius:264px 264px 0 0;background:{tint(key, .42)};z-index:2"></div>
+<div class="abs" style="left:262px;top:248px;width:556px;height:1102px;border-radius:278px 278px 0 0;border:1px solid var(--ink);border-bottom:0;opacity:.35;z-index:2"></div>
+{figure(f"cut-{n}.png", g, 1060, 586, 1300, z=3)}
+{photo(f"detail-{n}-1.jpg", 52, 300, 196, 196, -1.5)}{cap("I", d1["caption"], 54, 516, 200)}
+<div class="abs" style="left:52px;top:600px;width:200px;z-index:5"><div class="caps" style="margin-bottom:6px">On Eman</div>{stack}</div>
+<div class="abs" style="left:842px;top:300px;z-index:5"><div class="caps" style="margin-bottom:14px">Palette</div>{chips}</div>
+{photo(f"detail-{n}-2.jpg", 836, 686, 196, 261, 1.4)}{cap("II", d2["caption"], 838, 972, 200)}"""
+
+
+def layout_column(cfg, g, pal, key):
+    """Look 03: figure stands on the edge of a colour block; notes in a ruled column with leader lines."""
+    n, (d1, d2) = cfg["number"], cfg["details"]
+    H, CX, FEET = 1100, 370, 1240
+    p1, p2 = (pt(g, H, CX, FEET, *d["point"]) for d in (d1, d2))
+    a1, a2 = (770, 360 + 120), (780, 660 + 150)
+    lines = "".join(f'<line x1="{p[0]:.1f}" y1="{p[1]:.1f}" x2="{a[0]}" y2="{a[1]}"/>'
+                    f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="3.2"/>' for p, a in ((p1, a1), (p2, a2)))
+    return f"""{header(n)}
+<div class="abs" style="left:40px;top:118px;width:680px;height:1122px;background:{tint(key, .38)}"></div>
+{figure(f"cut-{n}.png", g, H, CX, FEET, z=3)}
+<svg class="abs" style="left:0;top:0;z-index:4" width="1080" height="1350"><g stroke="#1E1A1B" stroke-width="1" fill="#1E1A1B" opacity=".7">{lines}</g></svg>
+<div class="ttl" style="left:752px;top:118px;font-size:124px"><span class="i" style="display:block;font-size:84px;margin:0 0 4px 6px">{cfg['title'][0]}</span>
+<span class="r" style="display:block">{cfg['title'][1]}</span></div>
+{photo(f"detail-{n}-1.jpg", 770, 360, 240, 240)}{cap("I", d1["caption"], 772, 618)}
+{photo(f"detail-{n}-2.jpg", 780, 660, 230, 303)}{cap("II", d2["caption"], 782, 980)}
+{credits(cfg, 772, 1030, 268, label=70, size=16)}
+{chips_row(pal, 60, 1256, w=124, h=26, gap=10)}"""
+
+
+def layout_plate(cfg, g, pal, key):
+    """Look 04: one large framed detail plate, figure on a tall strip to the right."""
+    n, (d1, d2) = cfg["number"], cfg["details"]
+    total = 500
+    bar = "".join(f'<div class="chip" style="display:flex;flex-direction:column;gap:5px;width:{total // len(pal)}px">'
+                  f'<i style="height:34px;background:{c}"></i><b>{nm}</b><span>{c}</span></div>' for nm, c in pal)
+    return f"""{header(n)}
+<div class="abs" style="left:610px;top:118px;width:410px;height:1144px;background:{tint(key, .34)}"></div>
+{figure(f"cut-{n}.png", g, 1124, 815, 1262, z=3)}
+<div class="abs" style="left:72px;top:130px;width:470px;height:588px;border:1px solid var(--ink);opacity:.45"></div>
+<div class="abs" style="left:60px;top:118px;width:470px;height:588px;z-index:4;box-shadow:0 14px 28px rgba(40,30,25,.16)">
+<img src="detail-{n}-1.jpg" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+{cap("I", d1["caption"], 62, 734)}
+<div class="ttl" style="left:56px;top:774px;font-size:150px"><span class="r">{cfg['title'][0]}</span> <span class="i">{cfg['title'][1]}</span></div>
+{credits(cfg, 60, 956, 272, label=74, size=16, tight=True)}
+{photo(f"detail-{n}-2.jpg", 356, 984, 176, 122, 2)}{cap("II", d2["caption"], 358, 1126, 176)}
+<div class="abs" style="left:60px;top:1202px;display:flex;gap:0;z-index:5">{bar}</div>"""
+
+
+LAYOUTS = dict(panel=layout_panel, circle=layout_circle, arch=layout_arch, column=layout_column, plate=layout_plate)
+
+
+def slide_html(cfg, g, pal, key):
+    return HEAD + SLIDE_CSS + LAYOUTS[cfg["layout"]](cfg, g, pal, key) + "\n</body></html>"
 
 
 def shoot(name, out):

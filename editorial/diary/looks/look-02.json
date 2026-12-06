@@ -13,5 +13,107 @@
   480,
   520,
   560
+ ],
+ "layout": "arch",
+ "title": [
+  "Soft",
+  "Focus."
+ ],
+ "details": [
+  {
+   "box": [
+    378,
+    322,
+    538,
+    482
+   ],
+   "caption": "Brooch & heart pendant"
+  },
+  {
+   "box": [
+    340,
+    560,
+    580,
+    880
+   ],
+   "caption": "Lace beneath the knit"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "soft grey"
+  ],
+  [
+   "Cardigan",
+   "grey knit, ribbed cuffs"
+  ],
+  [
+   "Top",
+   "black, under the V"
+  ],
+  [
+   "Necklace",
+   "silver, heart pendant"
+  ],
+  [
+   "Brooch",
+   "silver, at the chest"
+  ],
+  [
+   "Layer",
+   "black lace, scalloped"
+  ],
+  [
+   "Trousers",
+   "black, wide-leg"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    400,
+    152,
+    460,
+    172
+   ]
+  ],
+  [
+   "Cardigan",
+   [
+    330,
+    420,
+    420,
+    500
+   ]
+  ],
+  [
+   "Lace",
+   [
+    400,
+    650,
+    560,
+    740
+   ]
+  ],
+  [
+   "Trousers",
+   [
+    400,
+    850,
+    520,
+    1000
+   ]
+  ],
+  [
+   "Shoes",
+   [
+    440,
+    1225,
+    500,
+    1255
+   ]
+  ]
  ]
 }

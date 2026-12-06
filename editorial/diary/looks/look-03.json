@@ -13,5 +13,116 @@
   430,
   526,
   520
+ ],
+ "layout": "column",
+ "title": [
+  "In the",
+  "Pink."
+ ],
+ "details": [
+  {
+   "box": [
+    326,
+    276,
+    486,
+    436
+   ],
+   "caption": "Satin collar, silver pendant",
+   "point": [
+    392,
+    330
+   ]
+  },
+  {
+   "box": [
+    286,
+    560,
+    506,
+    850
+   ],
+   "caption": "Tie belt & flap pockets",
+   "point": [
+    350,
+    600
+   ]
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "pale grey"
+  ],
+  [
+   "Shirt",
+   "pink satin, pointed collar"
+  ],
+  [
+   "Vest",
+   "mauve grey, sleeveless"
+  ],
+  [
+   "Belt",
+   "self-tie, long ends"
+  ],
+  [
+   "Trousers",
+   "matching, wide-leg"
+  ],
+  [
+   "Necklace",
+   "silver pendant"
+  ],
+  [
+   "Boots",
+   "brown, pointed toe"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    380,
+    183,
+    440,
+    200
+   ]
+  ],
+  [
+   "Shirt",
+   [
+    500,
+    430,
+    530,
+    520
+   ]
+  ],
+  [
+   "Shirt, shade",
+   [
+    500,
+    430,
+    530,
+    520
+   ],
+   "dark"
+  ],
+  [
+   "Vest",
+   [
+    380,
+    470,
+    480,
+    560
+   ]
+  ],
+  [
+   "Boots",
+   [
+    555,
+    1192,
+    592,
+    1222
+   ]
+  ]
  ]
 }

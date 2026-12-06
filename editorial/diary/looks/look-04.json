@@ -13,5 +13,109 @@
   520,
   465,
   580
+ ],
+ "layout": "plate",
+ "title": [
+  "Zip",
+  "Up."
+ ],
+ "details": [
+  {
+   "box": [
+    470,
+    250,
+    670,
+    500
+   ],
+   "caption": "Printed hijab, leaf brooch"
+  },
+  {
+   "box": [
+    418,
+    540,
+    648,
+    700
+   ],
+   "caption": "Ribbed pink sleeve, silver ring"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "white, black line print"
+  ],
+  [
+   "Vest",
+   "charcoal, zip front"
+  ],
+  [
+   "Brooch",
+   "silver, leaf & flower"
+  ],
+  [
+   "Top",
+   "pink, ribbed knit"
+  ],
+  [
+   "Trousers",
+   "charcoal, wide-leg"
+  ],
+  [
+   "Shoes",
+   "black, chunky sole"
+  ],
+  [
+   "Ring",
+   "silver"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    600,
+    280,
+    622,
+    380
+   ],
+   "light"
+  ],
+  [
+   "Print",
+   [
+    520,
+    280,
+    630,
+    400
+   ],
+   "dark"
+  ],
+  [
+   "Top",
+   [
+    430,
+    555,
+    490,
+    600
+   ]
+  ],
+  [
+   "Vest",
+   [
+    430,
+    470,
+    520,
+    560
+   ]
+  ],
+  [
+   "Shoes",
+   [
+    640,
+    1190,
+    690,
+    1222
+   ]
+  ]
  ]
 }
