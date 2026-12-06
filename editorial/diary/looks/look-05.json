@@ -1,0 +1,120 @@
+{
+ "number": "05",
+ "source": "source/diary-05.jpg",
+ "face": [
+  410,
+  180,
+  46,
+  60
+ ],
+ "mask_cuts": [],
+ "title": [
+  "Check,",
+  "Please."
+ ],
+ "details": [
+  {
+   "box": [
+    292,
+    330,
+    572,
+    610
+   ],
+   "caption": "Beads, belt & bangle"
+  },
+  {
+   "box": [
+    300,
+    890,
+    580,
+    1250
+   ],
+   "caption": "The pointed hem, tall boots"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "white"
+  ],
+  [
+   "Vest",
+   "dark brown, fur texture"
+  ],
+  [
+   "Shirt",
+   "white, full sleeves"
+  ],
+  [
+   "Necklace",
+   "long brown beads"
+  ],
+  [
+   "Belt",
+   "brown, at the waist"
+  ],
+  [
+   "Skirt",
+   "plaid, pointed hem"
+  ],
+  [
+   "Boots",
+   "brown, knee-high heels"
+  ]
+ ],
+ "key": [
+  330,
+  800,
+  480,
+  950
+ ],
+ "palette": [
+  [
+   "Shirt",
+   [
+    560,
+    385,
+    605,
+    465
+   ]
+  ],
+  [
+   "Plaid, light",
+   [
+    330,
+    800,
+    480,
+    950
+   ],
+   "light"
+  ],
+  [
+   "Plaid, dark",
+   [
+    330,
+    800,
+    480,
+    950
+   ],
+   "dark"
+  ],
+  [
+   "Vest",
+   [
+    320,
+    430,
+    380,
+    650
+   ]
+  ],
+  [
+   "Boots",
+   [
+    380,
+    1140,
+    428,
+    1200
+   ]
+  ]
+ ]
+}
