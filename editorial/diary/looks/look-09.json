@@ -1,0 +1,124 @@
+{
+ "number": "09",
+ "week": "02",
+ "mask_cuts": [],
+ "source": "source/diary-09.jpg",
+ "face": [
+  472,
+  280,
+  44,
+  58
+ ],
+ "key": [
+  330,
+  700,
+  560,
+  850
+ ],
+ "key_tone": "g",
+ "layout": "arch",
+ "label": "04",
+ "title": [
+  "Green",
+  "Light."
+ ],
+ "details": [
+  {
+   "box": [
+    415,
+    330,
+    545,
+    460
+   ],
+   "caption": "Blue beads over green"
+  },
+  {
+   "box": [
+    330,
+    520,
+    480,
+    720
+   ],
+   "caption": "Turned-back blue cuffs"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "royal blue"
+  ],
+  [
+   "Coat",
+   "green & blue geometric"
+  ],
+  [
+   "Cuffs",
+   "blue, turned back"
+  ],
+  [
+   "Top",
+   "green turtleneck"
+  ],
+  [
+   "Necklaces",
+   "blue & green beads"
+  ],
+  [
+   "Jeans",
+   "light wash, wide-leg"
+  ],
+  [
+   "Shoes",
+   "brown, chunky sole"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    440,
+    195,
+    520,
+    215
+   ]
+  ],
+  [
+   "Coat, green",
+   [
+    330,
+    700,
+    560,
+    850
+   ],
+   "g"
+  ],
+  [
+   "Coat, blue",
+   [
+    330,
+    700,
+    560,
+    850
+   ],
+   "b"
+  ],
+  [
+   "Jeans",
+   [
+    400,
+    1000,
+    520,
+    1100
+   ]
+  ],
+  [
+   "Shoes",
+   [
+    320,
+    1170,
+    360,
+    1200
+   ]
+  ]
+ ]
+}

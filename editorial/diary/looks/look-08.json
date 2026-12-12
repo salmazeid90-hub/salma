@@ -1,0 +1,124 @@
+{
+ "number": "08",
+ "week": "02",
+ "mask_cuts": [],
+ "source": "source/diary-08.jpg",
+ "face": [
+  535,
+  330,
+  42,
+  55
+ ],
+ "key": [
+  500,
+  410,
+  540,
+  450
+ ],
+ "layout": "plate",
+ "label": "03",
+ "title": [
+  "Saddle",
+  "Up."
+ ],
+ "title_size": 116,
+ "details": [
+  {
+   "box": [
+    400,
+    395,
+    640,
+    695
+   ],
+   "caption": "Suede bib, braids & buckle"
+  },
+  {
+   "box": [
+    345,
+    1110,
+    560,
+    1240
+   ],
+   "caption": "Studded suede boots"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "soft grey"
+  ],
+  [
+   "Blazer",
+   "grey, double-breasted"
+  ],
+  [
+   "Bib",
+   "tan suede, braided ties"
+  ],
+  [
+   "Shirt",
+   "white"
+  ],
+  [
+   "Belt",
+   "tan suede, brass buckle"
+  ],
+  [
+   "Trousers",
+   "charcoal, gathered hem"
+  ],
+  [
+   "Boots",
+   "tan suede, studded"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    500,
+    250,
+    560,
+    270
+   ]
+  ],
+  [
+   "Blazer",
+   [
+    600,
+    500,
+    660,
+    600
+   ]
+  ],
+  [
+   "Suede",
+   [
+    500,
+    410,
+    540,
+    450
+   ]
+  ],
+  [
+   "Trousers",
+   [
+    380,
+    900,
+    460,
+    1050
+   ]
+  ],
+  [
+   "Boots",
+   [
+    500,
+    1170,
+    540,
+    1200
+   ],
+   "light"
+  ]
+ ],
+ "fig_dx": -78
+}

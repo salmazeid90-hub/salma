@@ -1,0 +1,131 @@
+{
+ "number": "07",
+ "week": "02",
+ "mask_cuts": [],
+ "source": "source/diary-07.jpg",
+ "face": [
+  392,
+  240,
+  44,
+  58
+ ],
+ "key": [
+  470,
+  420,
+  500,
+  500
+ ],
+ "layout": "column",
+ "label": "02",
+ "title": [
+  "Blue",
+  "Notes."
+ ],
+ "details": [
+  {
+   "box": [
+    310,
+    380,
+    500,
+    570
+   ],
+   "caption": "Paisley, beads & a violet ring",
+   "point": [
+    420,
+    458
+   ]
+  },
+  {
+   "box": [
+    250,
+    560,
+    470,
+    850
+   ],
+   "caption": "Drawstring denim, tassels",
+   "point": [
+    312,
+    640
+   ]
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "light grey"
+  ],
+  [
+   "Jacket",
+   "off-white, zip front"
+  ],
+  [
+   "Shirt",
+   "white, collar & hem"
+  ],
+  [
+   "Shawl",
+   "blue paisley, tassels"
+  ],
+  [
+   "Trousers",
+   "dark denim, drawstring"
+  ],
+  [
+   "Boots",
+   "tan suede, buckle"
+  ],
+  [
+   "Bracelet",
+   "beaded"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    360,
+    160,
+    420,
+    180
+   ]
+  ],
+  [
+   "Jacket",
+   [
+    230,
+    460,
+    300,
+    500
+   ]
+  ],
+  [
+   "Shawl",
+   [
+    470,
+    380,
+    500,
+    500
+   ]
+  ],
+  [
+   "Denim",
+   [
+    250,
+    850,
+    330,
+    1000
+   ]
+  ],
+  [
+   "Boots",
+   [
+    480,
+    1175,
+    530,
+    1205
+   ],
+   "light"
+  ]
+ ],
+ "title_size": 104
+}

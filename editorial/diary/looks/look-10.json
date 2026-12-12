@@ -1,0 +1,133 @@
+{
+ "number": "10",
+ "week": "02",
+ "mask_cuts": [],
+ "source": "source/diary-10.jpg",
+ "face": [
+  432,
+  255,
+  40,
+  52
+ ],
+ "key": [
+  320,
+  700,
+  420,
+  900
+ ],
+ "layout": "panel",
+ "label": "05",
+ "title": [
+  "Marching",
+  "Orders."
+ ],
+ "title_size": 106,
+ "details": [
+  {
+   "box": [
+    320,
+    300,
+    520,
+    500
+   ],
+   "caption": "Braided frogging"
+  },
+  {
+   "box": [
+    280,
+    800,
+    512,
+    1150
+   ],
+   "caption": "The wrap, olive boots"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "burgundy"
+  ],
+  [
+   "Jacket",
+   "olive, braided frogging"
+  ],
+  [
+   "Shoulders",
+   "epaulettes"
+  ],
+  [
+   "Collar",
+   "stand-up"
+  ],
+  [
+   "Skirt",
+   "burgundy, wrap front"
+  ],
+  [
+   "Trousers",
+   "burgundy, wide-leg"
+  ],
+  [
+   "Boots",
+   "olive"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    400,
+    170,
+    470,
+    190
+   ]
+  ],
+  [
+   "Jacket",
+   [
+    520,
+    450,
+    560,
+    540
+   ]
+  ],
+  [
+   "Braid",
+   [
+    330,
+    360,
+    500,
+    480
+   ],
+   "dark"
+  ],
+  [
+   "Wrap",
+   [
+    320,
+    700,
+    420,
+    900
+   ]
+  ],
+  [
+   "Boots",
+   [
+    335,
+    1140,
+    375,
+    1160
+   ]
+  ]
+ ],
+ "patches": [
+  [
+   478,
+   932,
+   518,
+   996,
+   -42,
+   0
+  ]
+ ]
+}

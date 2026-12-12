@@ -1,0 +1,124 @@
+{
+ "number": "06",
+ "week": "02",
+ "mask_cuts": [],
+ "source": "source/diary-06.jpg",
+ "face": [
+  660,
+  410,
+  46,
+  60
+ ],
+ "key": [
+  600,
+  700,
+  640,
+  760
+ ],
+ "layout": "circle",
+ "label": "01",
+ "title": [
+  "Dots &",
+  "Dashes."
+ ],
+ "details": [
+  {
+   "box": [
+    680,
+    540,
+    850,
+    710
+   ],
+   "caption": "Polka dots meet stripes"
+  },
+  {
+   "box": [
+    540,
+    750,
+    800,
+    915
+   ],
+   "caption": "Wide navy belt, elastic waist"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "off-white"
+  ],
+  [
+   "Jacket",
+   "navy pinstripe, cropped"
+  ],
+  [
+   "Edging",
+   "red, on the lapels"
+  ],
+  [
+   "Scarf",
+   "polka dots & stripes"
+  ],
+  [
+   "Belt",
+   "navy, wide"
+  ],
+  [
+   "Bottoms",
+   "white, elastic waist"
+  ],
+  [
+   "Boots",
+   "navy, ankle"
+  ]
+ ],
+ "palette": [
+  [
+   "Hijab",
+   [
+    630,
+    305,
+    690,
+    335
+   ]
+  ],
+  [
+   "Jacket",
+   [
+    470,
+    850,
+    500,
+    940
+   ]
+  ],
+  [
+   "Scarf red",
+   [
+    700,
+    560,
+    870,
+    900
+   ],
+   "r"
+  ],
+  [
+   "Bottoms",
+   [
+    560,
+    1100,
+    700,
+    1300
+   ],
+   "light"
+  ],
+  [
+   "Boots",
+   [
+    580,
+    1520,
+    640,
+    1560
+   ]
+  ]
+ ],
+ "title_size": 106
+}

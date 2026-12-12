@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 from scipy import ndimage as nd
 
 HERE = Path(__file__).resolve().parent
@@ -29,7 +29,16 @@ WB = (0.975, 1.023, 0.849)
 
 def load(n):
     cfg = json.loads((HERE / "looks" / f"look-{n}.json").read_text())
-    cfg["_src"] = Image.open(HERE / cfg["source"]).convert("RGB")
+    src = Image.open(HERE / cfg["source"]).convert("RGB")
+    # Clone patches [x0, y0, x1, y1, dx, dy]: cover a stray prop edge (e.g. a glass
+    # table rim crossing the garment) with the same fabric from just beside it.
+    for x0, y0, x1, y1, dx, dy in cfg.get("patches", []):
+        m = Image.new("L", src.size, 0)
+        ImageDraw.Draw(m).rectangle((x0, y0, x1, y1), fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(3))
+        shifted = src.transform(src.size, Image.AFFINE, (1, 0, dx, 0, 1, dy))
+        src = Image.composite(shifted, src, m)
+    cfg["_src"] = src
     return cfg
 
 
@@ -115,7 +124,14 @@ def region_colour(cfg, box, tone=None):
     px = rgb[y0:y1, x0:x1][a[y0:y1, x0:x1] > 0.9]
     if tone:
         lum = px.mean(1)
-        px = px[lum >= np.percentile(lum, 85)] if tone == "light" else px[lum <= np.percentile(lum, 25)]
+        if tone == "light":
+            px = px[lum >= np.percentile(lum, 85)]
+        elif tone == "dark":
+            px = px[lum <= np.percentile(lum, 25)]
+        else:  # "r"/"g"/"b": pixels where that channel clearly leads (one colour of a print)
+            i = "rgb".index(tone)
+            lead = px[:, i] - np.delete(px, i, 1).max(1)
+            px = px[lead >= max(np.percentile(lead, 80), 4)]
     c = enhance.lin_to_srgb(np.median(enhance.srgb_to_lin(px), 0) * np.array(WB))
     return "#%02X%02X%02X" % tuple(int(round(v)) for v in c)
 
