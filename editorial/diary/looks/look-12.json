@@ -1,0 +1,245 @@
+{
+ "number": "12",
+ "week": "03",
+ "source": "source/diary-12.jpg",
+ "face": [
+  393,
+  150,
+  42,
+  55
+ ],
+ "label": "02",
+ "mask_cuts": [
+  [
+   [
+    0,
+    530
+   ],
+   [
+    195,
+    530
+   ],
+   [
+    230,
+    600
+   ],
+   [
+    236,
+    640
+   ],
+   [
+    240,
+    700
+   ],
+   [
+    236,
+    1040
+   ],
+   [
+    0,
+    1040
+   ]
+  ],
+  [
+   [
+    0,
+    1040
+   ],
+   [
+    228,
+    1040
+   ],
+   [
+    232,
+    1100
+   ],
+   [
+    292,
+    1137
+   ],
+   [
+    318,
+    1140
+   ],
+   [
+    318,
+    1175
+   ],
+   [
+    0,
+    1175
+   ]
+  ]
+ ],
+ "bg": "#F4C82E",
+ "big": "GRAPHIC",
+ "big_col": "#FFFFFF",
+ "script": "content",
+ "script_col": "#1E1A1B",
+ "title": "Graphic content",
+ "notes": [
+  {
+   "text": "a brooch on the hijab",
+   "at": [
+    40,
+    420
+   ],
+   "point": [
+    360,
+    305
+   ]
+  },
+  {
+   "text": "black & white knit",
+   "at": [
+    800,
+    500
+   ],
+   "point": [
+    485,
+    470
+   ]
+  },
+  {
+   "text": "white stitched hems",
+   "at": [
+    40,
+    1222
+   ],
+   "point": [
+    330,
+    1240
+   ]
+  }
+ ],
+ "details": [
+  {
+   "box": [
+    290,
+    300,
+    470,
+    480
+   ],
+   "caption": "the knit, up close",
+   "x": 48,
+   "y": 560,
+   "w": 220,
+   "h": 220,
+   "rot": -4,
+   "tape": "#F29BB0"
+  },
+  {
+   "box": [
+    250,
+    1020,
+    520,
+    1250
+   ],
+   "caption": "patent boots",
+   "x": 812,
+   "y": 780,
+   "w": 220,
+   "h": 190,
+   "rot": 6,
+   "tape": "#9FD3F2"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "white, with brooch"
+  ],
+  [
+   "Vest",
+   "black & white knit"
+  ],
+  [
+   "Neckline",
+   "deep V"
+  ],
+  [
+   "Shirt",
+   "white"
+  ],
+  [
+   "Trousers",
+   "black, wide-leg"
+  ],
+  [
+   "Hems",
+   "white stitching"
+  ],
+  [
+   "Boots",
+   "black patent"
+  ]
+ ],
+ "tag": {
+  "x": 40,
+  "y": 856,
+  "rot": -3
+ },
+ "dots": {
+  "x": 820,
+  "y": 1290
+ },
+ "palette": [
+  [
+   "Knit, black",
+   [
+    300,
+    520,
+    360,
+    620
+   ],
+   "dark"
+  ],
+  [
+   "Knit, white",
+   [
+    300,
+    520,
+    360,
+    620
+   ],
+   "light"
+  ],
+  [
+   "Shirt",
+   [
+    220,
+    420,
+    260,
+    520
+   ]
+  ],
+  [
+   "Trousers",
+   [
+    300,
+    800,
+    450,
+    1000
+   ]
+  ],
+  [
+   "Hijab",
+   [
+    360,
+    215,
+    430,
+    250
+   ]
+  ]
+ ],
+ "fig": {
+  "cx": 545,
+  "h": 1180,
+  "feet": 1300
+ },
+ "script_at": [
+  806,
+  372,
+  -6
+ ]
+}

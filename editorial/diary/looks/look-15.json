@@ -1,0 +1,245 @@
+{
+ "number": "15",
+ "week": "03",
+ "source": "source/diary-15.jpg",
+ "face": [
+  535,
+  265,
+  50,
+  65
+ ],
+ "label": "05",
+ "mask_cuts": [
+  [
+   [
+    618,
+    1330
+   ],
+   [
+    700,
+    1330
+   ],
+   [
+    700,
+    1420
+   ],
+   [
+    618,
+    1420
+   ]
+  ]
+ ],
+ "patches": [
+  {
+   "box": [
+    503,
+    1196,
+    666,
+    1292
+   ],
+   "dy": -130,
+   "feather": 6
+  },
+  {
+   "box": [
+    500,
+    1288,
+    626,
+    1372
+   ],
+   "dy": -90,
+   "feather": 6
+  }
+ ],
+ "bg": "#C3B1F0",
+ "big": "CAMEL",
+ "big_col": "#FFFFFF",
+ "script": "season",
+ "script_col": "#5A3A22",
+ "title": "Camel season",
+ "notes": [
+  {
+   "text": "statement beads",
+   "at": [
+    48,
+    272
+   ],
+   "point": [
+    540,
+    330
+   ]
+  },
+  {
+   "text": "gold buckle",
+   "at": [
+    40,
+    656
+   ],
+   "point": [
+    520,
+    668
+   ]
+  },
+  {
+   "text": "white cuffs peek out",
+   "at": [
+    790,
+    560
+   ],
+   "point": [
+    650,
+    690
+   ]
+  },
+  {
+   "text": "tan suede boots",
+   "at": [
+    790,
+    1180
+   ],
+   "point": [
+    560,
+    1350
+   ]
+  },
+  {
+   "text": "big pleats, wide legs",
+   "at": [
+    40,
+    1110
+   ],
+   "point": [
+    400,
+    1000
+   ]
+  }
+ ],
+ "details": [
+  {
+   "box": [
+    455,
+    330,
+    615,
+    460
+   ],
+   "caption": "the pendant",
+   "x": 46,
+   "y": 360,
+   "w": 215,
+   "h": 215,
+   "rot": -5,
+   "tape": "#F6D98B"
+  },
+  {
+   "box": [
+    430,
+    600,
+    700,
+    770
+   ],
+   "caption": "buckle & cuffs",
+   "x": 816,
+   "y": 760,
+   "w": 215,
+   "h": 170,
+   "rot": 5,
+   "tape": "#F29BB0"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "white"
+  ],
+  [
+   "Blazer",
+   "camel, single-breasted"
+  ],
+  [
+   "Top",
+   "white"
+  ],
+  [
+   "Necklace",
+   "beads, gold pendant"
+  ],
+  [
+   "Belt",
+   "brown, gold buckle"
+  ],
+  [
+   "Trousers",
+   "cream, pleated"
+  ],
+  [
+   "Boots",
+   "tan suede"
+  ]
+ ],
+ "tag": {
+  "x": 40,
+  "y": 732,
+  "rot": -3
+ },
+ "dots": {
+  "x": 820,
+  "y": 1290
+ },
+ "palette": [
+  [
+   "Camel",
+   [
+    360,
+    430,
+    420,
+    560
+   ]
+  ],
+  [
+   "Cream",
+   [
+    380,
+    950,
+    480,
+    1100
+   ]
+  ],
+  [
+   "White top",
+   [
+    500,
+    420,
+    560,
+    500
+   ]
+  ],
+  [
+   "Beads",
+   [
+    490,
+    220,
+    600,
+    260
+   ]
+  ],
+  [
+   "Belt",
+   [
+    560,
+    650,
+    600,
+    680
+   ]
+  ]
+ ],
+ "fig": {
+  "cx": 530,
+  "h": 1180,
+  "feet": 1306
+ },
+ "script_at": [
+  790,
+  352,
+  -6
+ ]
+}

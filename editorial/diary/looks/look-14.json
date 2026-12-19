@@ -1,0 +1,260 @@
+{
+ "number": "14",
+ "week": "03",
+ "source": "source/diary-14.jpg",
+ "face": [
+  428,
+  275,
+  42,
+  52
+ ],
+ "label": "04",
+ "mask_cuts": [
+  [
+   [
+    180,
+    600
+   ],
+   [
+    205,
+    640
+   ],
+   [
+    228,
+    690
+   ],
+   [
+    236,
+    740
+   ],
+   [
+    246,
+    790
+   ],
+   [
+    268,
+    830
+   ],
+   [
+    300,
+    858
+   ],
+   [
+    318,
+    880
+   ],
+   [
+    318,
+    960
+   ],
+   [
+    180,
+    960
+   ]
+  ],
+  [
+   [
+    507,
+    832
+   ],
+   [
+    570,
+    840
+   ],
+   [
+    570,
+    895
+   ],
+   [
+    495,
+    895
+   ],
+   [
+    508,
+    870
+   ]
+  ]
+ ],
+ "bg": "#F6B183",
+ "big": "CAPE",
+ "big_col": "#24306E",
+ "script": "crusader",
+ "script_col": "#FFF1E4",
+ "title": "Cape crusader",
+ "notes": [
+  {
+   "text": "sunray stripes",
+   "at": [
+    40,
+    470
+   ],
+   "point": [
+    300,
+    450
+   ]
+  },
+  {
+   "text": "lace sleeves",
+   "at": [
+    810,
+    436
+   ],
+   "point": [
+    560,
+    420
+   ]
+  },
+  {
+   "text": "a skinny belt",
+   "at": [
+    810,
+    566
+   ],
+   "point": [
+    500,
+    612
+   ]
+  },
+  {
+   "text": "navy pinstripes",
+   "at": [
+    44,
+    1040
+   ],
+   "point": [
+    340,
+    1000
+   ]
+  }
+ ],
+ "details": [
+  {
+   "box": [
+    430,
+    330,
+    560,
+    460
+   ],
+   "caption": "lace on lace",
+   "x": 820,
+   "y": 650,
+   "w": 210,
+   "h": 210,
+   "rot": 5,
+   "tape": "#BFE3D6"
+  },
+  {
+   "box": [
+    310,
+    370,
+    460,
+    550
+   ],
+   "caption": "the stripes",
+   "x": 46,
+   "y": 600,
+   "w": 220,
+   "h": 245,
+   "rot": -5,
+   "tape": "#F29BB0"
+  }
+ ],
+ "credits": [
+  [
+   "Hijab",
+   "cream"
+  ],
+  [
+   "Cape",
+   "navy/burgundy/cream"
+  ],
+  [
+   "Blouse",
+   "cream lace"
+  ],
+  [
+   "Sleeves",
+   "lace, frilled cuffs"
+  ],
+  [
+   "Belt",
+   "cream, thin"
+  ],
+  [
+   "Trousers",
+   "navy pinstripe"
+  ],
+  [
+   "Boots",
+   "navy"
+  ]
+ ],
+ "tag": {
+  "x": 812,
+  "y": 962,
+  "rot": 3
+ },
+ "dots": {
+  "x": 40,
+  "y": 1290
+ },
+ "palette": [
+  [
+   "Cream",
+   [
+    450,
+    440,
+    490,
+    560
+   ]
+  ],
+  [
+   "Burgundy",
+   [
+    330,
+    600,
+    380,
+    640
+   ],
+   "dark"
+  ],
+  [
+   "Navy",
+   [
+    340,
+    900,
+    400,
+    1000
+   ]
+  ],
+  [
+   "Lace",
+   [
+    520,
+    420,
+    560,
+    500
+   ]
+  ],
+  [
+   "Stripe white",
+   [
+    300,
+    460,
+    360,
+    520
+   ],
+   "light"
+  ]
+ ],
+ "fig": {
+  "cx": 520,
+  "h": 1190,
+  "feet": 1306
+ },
+ "script_at": [
+  786,
+  334,
+  -6
+ ]
+}

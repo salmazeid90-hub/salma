@@ -32,11 +32,22 @@ def load(n):
     src = Image.open(HERE / cfg["source"]).convert("RGB")
     # Clone patches [x0, y0, x1, y1, dx, dy]: cover a stray prop edge (e.g. a glass
     # table rim crossing the garment) with the same fabric from just beside it.
-    for x0, y0, x1, y1, dx, dy in cfg.get("patches", []):
+    # A patch may also be a dict: {"box", "dx", "dy", "feather", "mirror"}; "mirror" fills
+    # the box with the fabric just to its left, flipped, so vertical pleats stay unbroken.
+    for p in cfg.get("patches", []):
+        if isinstance(p, list):
+            p = dict(box=p[:4], dx=p[4], dy=p[5])
+        x0, y0, x1, y1 = p["box"]
         m = Image.new("L", src.size, 0)
         ImageDraw.Draw(m).rectangle((x0, y0, x1, y1), fill=255)
-        m = m.filter(ImageFilter.GaussianBlur(3))
-        shifted = src.transform(src.size, Image.AFFINE, (1, 0, dx, 0, 1, dy))
+        m = m.filter(ImageFilter.GaussianBlur(p.get("feather", 3)))
+        if p.get("mirror"):
+            w = x1 - x0
+            piece = src.crop((x0 - w, y0, x0, y1)).transpose(Image.FLIP_LEFT_RIGHT)
+            shifted = src.copy()
+            shifted.paste(piece, (x0, y0))
+        else:
+            shifted = src.transform(src.size, Image.AFFINE, (1, 0, p.get("dx", 0), 0, 1, p.get("dy", 0)))
         src = Image.composite(shifted, src, m)
     cfg["_src"] = src
     return cfg
