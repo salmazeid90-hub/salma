@@ -124,11 +124,11 @@
   }
  ],
  "bg": "#F4A9BA",
- "big": "FRINGE",
+ "big": "BOHO",
  "big_col": "#7A1F33",
- "script": "benefits",
+ "script": "fringe & suede",
  "script_col": "#1E1A1B",
- "title": "Fringe benefits",
+ "title": "Boho, fringe & suede",
  "notes": [
   {
    "text": "studded collar",
@@ -295,7 +295,7 @@
  ],
  "fig": {
   "cx": 530,
-  "h": 1180,
+  "h": 1040,
   "feet": 1306
  },
  "script_at": [

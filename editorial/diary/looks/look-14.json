@@ -40,11 +40,11 @@
     858
    ],
    [
-    318,
+    296,
     880
    ],
    [
-    318,
+    296,
     960
    ],
    [
@@ -76,11 +76,11 @@
   ]
  ],
  "bg": "#F6B183",
- "big": "CAPE",
+ "big": "STRIPES",
  "big_col": "#24306E",
- "script": "crusader",
+ "script": "with a|lace twist",
  "script_col": "#FFF1E4",
- "title": "Cape crusader",
+ "title": "Stripes, with a lace twist",
  "notes": [
   {
    "text": "sunray stripes",
@@ -249,12 +249,13 @@
  ],
  "fig": {
   "cx": 520,
-  "h": 1190,
+  "h": 1050,
   "feet": 1306
  },
  "script_at": [
-  786,
-  334,
-  -6
+  52,
+  296,
+  -6,
+  "r"
  ]
 }

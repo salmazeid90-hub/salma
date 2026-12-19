@@ -124,11 +124,11 @@
   }
  ],
  "bg": "#E4553A",
- "big": "TWEED",
+ "big": "CLASSIC",
  "big_col": "#FFF1E4",
- "script": "after dark",
+ "script": "tweed &|black satin",
  "script_col": "#1E1A1B",
- "title": "Tweed, after dark",
+ "title": "Classic, tweed & black satin",
  "notes": [
   {
    "text": "tweed + black trim",
@@ -277,12 +277,13 @@
  ],
  "fig": {
   "cx": 560,
-  "h": 1170,
+  "h": 1030,
   "feet": 1312
  },
  "script_at": [
-  748,
-  352,
-  -6
+  46,
+  330,
+  -6,
+  "r"
  ]
 }

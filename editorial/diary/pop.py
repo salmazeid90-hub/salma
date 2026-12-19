@@ -25,7 +25,7 @@ CSS = """<style>
 body{background:var(--bg)}
 .grain{position:absolute;inset:0;background:url(paper.png) 0 0/1080px 1350px;mix-blend-mode:multiply;opacity:.55;z-index:0}
 .big{position:absolute;left:0;right:0;text-align:center;line-height:1;font:500 300px/1 Bod;letter-spacing:-.02em;white-space:nowrap;z-index:1}
-.script{position:absolute;font:700 76px/1 Hand;white-space:nowrap;z-index:5}
+.script{position:absolute;font:700 58px/1 Hand;white-space:nowrap;z-index:5}
 .note{position:absolute;font:500 31px/1.05 Hand;color:var(--ink);white-space:nowrap;z-index:6}
 .pol{position:absolute;background:#fff;padding:9px 9px 40px;box-shadow:0 3px 4px rgba(0,0,0,.10),0 16px 30px rgba(0,0,0,.20);z-index:4}
 .pol img{display:block;width:100%;height:100%;object-fit:cover}
@@ -56,7 +56,8 @@ body{background:var(--bg)}
 // Fit each .fit element to its data-w width (the big words), after fonts load.
 document.fonts.load('500 300px Bod').then(() => document.querySelectorAll('.fit').forEach(e => {
   const s = e.querySelector('span');
-  e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * (+e.dataset.w) / s.getBoundingClientRect().width) + 'px';
+  const fit = parseFloat(getComputedStyle(e).fontSize) * (+e.dataset.w) / s.getBoundingClientRect().width;
+  e.style.fontSize = Math.min(fit, +(e.dataset.max || 1e9)) + 'px';
 }));
 </script>"""
 
@@ -72,6 +73,10 @@ def arrow(x0, y0, x1, y1, bend=0.22, col=INK, short=10):
     h = [(x1 - 15 * math.cos(a + s), y1 - 15 * math.sin(a + s)) for s in (0.45, -0.45)]
     return (f'<path d="M{x0:.1f},{y0:.1f} Q{cx:.1f},{cy:.1f} {x1:.1f},{y1:.1f}" fill="none"/>'
             f'<path d="M{h[0][0]:.1f},{h[0][1]:.1f} L{x1:.1f},{y1:.1f} L{h[1][0]:.1f},{h[1][1]:.1f}" fill="none"/>')
+
+
+def spark(p):
+    return '' if not p else sparkle(*p, 16) + sparkle(*[v - 34 for v in p], 9)
 
 
 def sparkle(x, y, s=18, col=INK):
@@ -112,13 +117,13 @@ def slide(cfg, g, pal):
 {B.MARKS}
 <div class="abs" style="left:60px;top:40px;line-height:1;white-space:nowrap;z-index:6">{B.nameplate(22, '.12em')}</div>
 <div class="pill">Week {WEEK} · Look {cfg['label']} / 05</div>
-<div class="big fit" data-w="{cfg.get('big_w', 1000)}" style="top:{big_top}px;color:{cfg['big_col']}"><span>{cfg['big']}</span></div>
+<div class="big fit" data-w="{cfg.get('big_w', 1000)}" data-max="172" style="top:{big_top}px;color:{cfg['big_col']}"><span>{cfg['big']}</span></div>
 {B.figure(f"cut-{n}.png", g, H, CX, FEET, z=3)}
-<div class="script" style="left:{sc[0]}px;top:{sc[1]}px;color:{cfg['script_col']};transform:rotate({sc[2]}deg)">{cfg['script']}</div>
+<div class="script" style="{'right' if len(sc) > 3 else 'left'}:{sc[0]}px;top:{sc[1]}px;text-align:{'right' if len(sc) > 3 else 'left'};color:{cfg['script_col']};transform:rotate({sc[2]}deg)">{cfg['script'].replace('|', '<br>')}</div>
 <svg class="abs" style="left:0;top:0;z-index:5;overflow:visible" width="1080" height="1350">
 <g stroke="#FFF8EE" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55">{''.join(svg)}</g>
 <g stroke="{INK}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">{''.join(svg)}</g>
-{sparkle(*cfg.get('spark', [1000, 150]), 16)}{sparkle(*[v - 34 for v in cfg.get('spark', [1000, 150])], 9)}</svg>
+{spark(cfg.get('spark', [1000, 150]))}</svg>
 {''.join(notes)}{''.join(pols)}
 <div class="tag" style="left:{t['x']}px;top:{t['y']}px;transform:rotate({t['rot']}deg)"><div class="h">On Eman</div>{rows}<div class="pal">{dots}</div></div>
 </body></html>"""

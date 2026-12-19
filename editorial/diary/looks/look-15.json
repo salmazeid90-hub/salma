@@ -52,11 +52,11 @@
   }
  ],
  "bg": "#C3B1F0",
- "big": "CAMEL",
+ "big": "NEUTRALS",
  "big_col": "#FFFFFF",
- "script": "season",
+ "script": "camel|& cream",
  "script_col": "#5A3A22",
- "title": "Camel season",
+ "title": "Neutrals, camel & cream",
  "notes": [
   {
    "text": "statement beads",
@@ -234,12 +234,14 @@
  ],
  "fig": {
   "cx": 530,
-  "h": 1180,
+  "h": 1040,
   "feet": 1306
  },
  "script_at": [
-  790,
-  352,
-  -6
- ]
+  56,
+  330,
+  -6,
+  "r"
+ ],
+ "spark": null
 }

@@ -72,11 +72,11 @@
   ]
  ],
  "bg": "#F4C82E",
- "big": "GRAPHIC",
+ "big": "MONOCHROME",
  "big_col": "#FFFFFF",
- "script": "content",
+ "script": "in black|& white",
  "script_col": "#1E1A1B",
- "title": "Graphic content",
+ "title": "Monochrome, in black & white",
  "notes": [
   {
    "text": "a brooch on the hijab",
@@ -234,12 +234,14 @@
  ],
  "fig": {
   "cx": 545,
-  "h": 1180,
+  "h": 1040,
   "feet": 1300
  },
  "script_at": [
-  806,
-  372,
-  -6
- ]
+  52,
+  350,
+  -6,
+  "r"
+ ],
+ "spark": null
 }
